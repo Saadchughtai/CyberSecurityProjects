@@ -116,7 +116,7 @@ Risk management, compliance assessment, security auditing, and security governan
 
 ### 🔹 3. TryHackMe SOC Labs
 
-**Status:** Planned
+**Status:** In Process
 
 This section will document hands-on security operations labs completed through TryHackMe.
 
