@@ -1,37 +1,39 @@
-
 # 🛡️ Cybersecurity Portfolio
 
 ## 👨‍💻 About Me
 
 I am an MSc Cybersecurity graduate from Teesside University, UK, with two years of professional experience as a Software Quality Assurance Engineer.
 
-I have completed the Google Cybersecurity Professional Certificate and am continuously developing my practical cybersecurity skills through hands-on labs, security investigations, and professional training.
+I have completed the Google Cybersecurity Professional Certificate and am continuing to develop my practical cybersecurity skills through hands-on exercises, security investigations and professional training.
 
-My interests include:
+My areas of interest include:
 
 - Security Operations Centre (SOC) Analysis
 - Governance, Risk and Compliance (GRC)
 - Vulnerability Management
 - Information Security
-- Security Testing and Incident Response
+- Incident Response
+- Network Security
 
-This repository showcases my practical cybersecurity projects, investigations, and technical skills.
+This repository showcases my cybersecurity projects, practical exercises and ongoing learning as I transition into the cybersecurity field.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Security Operations
-- Security monitoring and incident investigation
-- Network traffic analysis
-- Log analysis
-- Security incident documentation
+- Security incident analysis
+- Incident documentation
+- Phishing investigation exercises
+- Log and security event analysis
 
 ### Network Security
-- TCP/IP, DNS, ICMP
+- TCP/IP
+- DNS
+- ICMP
 - Wireshark
 - tcpdump
-- Network troubleshooting
+- Network traffic analysis
 
 ### Vulnerability Management
 - Nessus
@@ -40,21 +42,21 @@ This repository showcases my practical cybersecurity projects, investigations, a
 - Risk prioritisation
 - Remediation recommendations
 
-### Governance, Risk and Compliance
+### Security, Risk and Compliance
+- NIST Cybersecurity Framework fundamentals
 - ISO 27001 fundamentals
-- NIST Cybersecurity Framework
 - Security risk assessments
-- Security controls and audit documentation
+- Security controls
+- Compliance checklist exercises
 
-### Programming and Testing
+### Programming and Technical Tools
 - Python
 - SQL
 - Postman
 - Selenium
 - Jira
-- Software Quality Assurance
 
-### Operating Systems
+### Operating Systems and Administration
 - Windows
 - Linux
 - Active Directory
@@ -66,81 +68,80 @@ This repository showcases my practical cybersecurity projects, investigations, a
 
 ### 🔹 1. Google Cybersecurity Professional Certificate
 
-**Status:** Completed
+**Status: Completed**
 
-This section contains practical cybersecurity projects completed during the Google Cybersecurity Professional Certificate.
+Projects and practical exercises completed as part of the Google Cybersecurity Professional Certificate.
 
 **Projects:**
 
-- **DNS & ICMP Network Traffic Analysis**
-  - Investigated website connectivity issues using tcpdump.
-  - Analysed DNS requests and ICMP error responses.
-  - Documented findings and recommendations.
-
-- **Network Attack Analysis using Wireshark**
-  - Analysed network traffic.
-  - Investigated suspicious network behaviour.
-  - Documented technical findings.
-
-- **Cybersecurity Incident Report**
-  - Investigated a simulated network incident.
-  - Prepared an incident analysis report.
+- **Apply Filters to SQL Queries** – Practised using SQL filters and logical operators to retrieve login activity and employee information for security-related tasks.
+- **Botium Toys – Security Controls and Compliance Checklist** – Completed a security controls and compliance checklist based on a fictional organisational scenario.
+- **DNS & ICMP Network Traffic Analysis** – Analysed DNS and ICMP traffic as part of a network troubleshooting exercise.
+- **Incident Handling & Security Investigation Journal** – Documented guided security exercises involving phishing analysis, malware-related research and network traffic analysis.
+- **Incident Report Analysis** – Analysed a simulated denial-of-service incident and documented findings and recommendations.
+- **Security Risk Assessment** – Reviewed security risks and documented recommendations to improve security practices.
 
 **Skills demonstrated:**
-Network analysis, incident investigation, troubleshooting, and technical reporting.
 
-📁 [View Google Cybersecurity Projects](./Google-Cybersecurity/)
+SQL, network traffic analysis, security investigation, incident documentation, risk assessment, security controls and compliance awareness.
 
----
-
-### 🔹 2. Governance, Risk and Compliance (GRC)
-
-**Status:** Planned
-
-This section will contain hands-on GRC projects developed through professional training.
-
-**Planned projects:**
-
-- ISO 27001 Gap Assessment
-- Cybersecurity Risk Assessment
-- Risk Register Development
-- Security Audit Report
-- NIST Cybersecurity Framework Assessment
-
-**Skills to develop:**
-Risk management, compliance assessment, security auditing, and security governance.
-
-📁 [View GRC Projects](./GRC-Projects/)
+📁 [View Google Cybersecurity Certificate Projects](./Google-Cybersecurity-Certificate/)
 
 ---
 
-### 🔹 3. TryHackMe SOC Labs
+### 🔹 2. SOC Level 1 Portfolio
 
-**Status:** In Process
+**Status: In Progress**
 
-This section will document hands-on security operations labs completed through TryHackMe.
+This section contains practical exercises and investigations focused on developing skills relevant to Security Operations Centre roles.
 
-**Planned investigations:**
+**Projects:**
 
-- SIEM Alert Investigation
-- Windows Event Log Analysis
-- Phishing Email Investigation
-- Network Traffic Analysis
-- Security Incident Response
+- **01 – Phishing Analysis**
+- **02 – Network Traffic Analysis**
+- **03 – SIEM Investigation / IDS & IPS Alert Investigation**
 
-**Skills to develop:**
-Threat detection, incident triage, log analysis, and security monitoring.
+**Skills being developed:**
 
-📁 [View TryHackMe SOC Labs](./TryHackMe-SOC-Labs/)
+- Phishing analysis
+- Network traffic analysis
+- Security alert investigation
+- Log analysis
+- Incident triage
+- Threat detection
+- Security investigation documentation
+
+📁 [View SOC Level 1 Portfolio](./SOC-Level-1-Portfolio/)
+
+---
+
+### 🔹 3. Governance, Risk and Compliance (GRC)
+
+**Status: Pending**
+
+I plan to develop practical GRC projects as part of my ongoing cybersecurity learning.
+
+**Planned areas:**
+
+- ISO 27001 gap assessment
+- Cybersecurity risk assessment
+- Risk register development
+- Security audit documentation
+- NIST Cybersecurity Framework assessment
+
+**Areas to develop:**
+
+Risk management, security governance, compliance assessment, security auditing and security controls.
 
 ---
 
 ## 🎓 Education
 
-### MSc Cybersecurity — Merit
+### MSc Cybersecurity – Merit
 **Teesside University, United Kingdom | 2025**
 
 Relevant areas:
+
 - Network Security
 - Digital Forensics
 - Incident Response
@@ -158,28 +159,15 @@ Relevant areas:
 ### Completed
 - Google Cybersecurity Professional Certificate
 
-### Planned / Professional Development
-- GRC Mastery Training
-- ISO 27001 Lead Auditor Training
-- TryHackMe Pre Security
-- TryHackMe Cyber Security 101
-- TryHackMe SOC Level 1
-- CompTIA Security+
+### Ongoing Learning and Professional Development
+- GRC training
+- ISO 27001 Lead Auditor training
+- TryHackMe cybersecurity learning paths
+- CompTIA Security+ preparation
 
 ---
 
-## 💼 Professional Background
 
-### Software Quality Assurance Engineer
-**2 Years of Professional Experience**
-
-- Conducted software testing and defect investigations.
-- Performed root-cause analysis and technical troubleshooting.
-- Used Postman, Selenium, and Jira.
-- Worked within Agile development environments.
-- Developed analytical, documentation, and problem-solving skills.
-
----
 
 ## 🎯 Career Objective
 
@@ -192,15 +180,14 @@ My target roles include:
 - Junior GRC Analyst
 - Information Security Analyst
 - Vulnerability Management Analyst
-- Security Testing Analyst
 - IT Risk and Compliance Analyst
 
-My goal is to apply my technical background, cybersecurity education, and hands-on experience to help organisations strengthen their security posture.
+My goal is to build on my technical background, cybersecurity education and practical learning to contribute to an organisation's security operations and security improvement efforts.
 
 ---
 
 ## 📈 Continuous Learning
 
-I regularly update this portfolio with new cybersecurity labs, technical investigations, and practical projects as I continue developing my skills.
+I am continuing to develop my cybersecurity skills through practical projects, security labs and professional training. I regularly update this repository as I complete new exercises and projects.
 
 Thank you for visiting my cybersecurity portfolio!
