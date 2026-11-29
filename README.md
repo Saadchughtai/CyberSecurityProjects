@@ -167,7 +167,22 @@ Relevant areas:
 
 ---
 
+## 💼 Professional Background
 
+### Software Quality Assurance (SQA) Engineer
+**2 Years of Professional Experience**
+
+- Conducted software testing to identify defects, functional issues and unexpected behaviour.
+- Executed test cases and documented test results.
+- Performed API testing using Postman.
+- Worked with Selenium for test automation.
+- Used Jira for defect tracking and task management.
+- Investigated software issues and supported root-cause analysis.
+- Worked within Agile development environments.
+
+My experience in Software Quality Assurance has strengthened my analytical thinking, attention to detail, troubleshooting and documentation skills, which I am now applying to cybersecurity.
+
+---
 
 ## 🎯 Career Objective
 
