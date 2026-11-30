@@ -43,7 +43,11 @@ This helped me understand the firewall log entries and identify the types of blo
 
 **Screenshots**
 
-![Viewing the firewall log](YOUR_IMAGE_LINK)
+<img width="1863" height="1681" alt="image" src="https://github.com/user-attachments/assets/d9ff63c7-a423-48f0-892f-7e02d2e85dd0" />
+<img width="1860" height="1673" alt="image" src="https://github.com/user-attachments/assets/f7aaadf8-73c8-4ee0-add8-7cad564be5c6" />
+<img width="1860" height="1674" alt="image" src="https://github.com/user-attachments/assets/8cbd1544-bdc0-48c2-a69d-1249af7b0670" />
+
+
 
 ---
 
@@ -69,7 +73,10 @@ I used this IP as a pivot point to investigate other log sources and look for re
 
 **Screenshots**
 
-![Firewall reconnaissance investigation](YOUR_IMAGE_LINK)
+<img width="1859" height="1678" alt="image" src="https://github.com/user-attachments/assets/9b524781-1dca-4c5b-8d08-7ecfb6a5a2ea" />
+<img width="1854" height="1679" alt="image" src="https://github.com/user-attachments/assets/c8a7c071-a40d-4b3a-a9ad-fbb32e376210" />
+
+
 
 ### Internal Host Targeted by Scans
 
@@ -79,7 +86,7 @@ During the firewall investigation, I identified the internal host targeted by th
 
 **Screenshots**
 
-![Internal host targeted by scans](YOUR_IMAGE_LINK)
+<img width="1854" height="1679" alt="image" src="https://github.com/user-attachments/assets/c8a7c071-a40d-4b3a-a9ad-fbb32e376210" />
 
 ---
 
@@ -99,7 +106,7 @@ I then narrowed down the investigation using the suspicious IP address to examin
 
 **Screenshots**
 
-![VPN failed login investigation](YOUR_IMAGE_LINK)
+<img width="1863" height="1670" alt="image" src="https://github.com/user-attachments/assets/4810c61d-0e4d-4edd-8e7d-0d82851b5c80" />
 
 ### Successful VPN Login
 
@@ -111,7 +118,9 @@ This provided an important indicator for further investigation because the assig
 
 **Screenshots**
 
-![Successful VPN login and assigned IP](YOUR_IMAGE_LINK)
+<img width="1860" height="1675" alt="image" src="https://github.com/user-attachments/assets/975356ff-a070-4f49-a138-6006bb12544a" />
+<img width="1865" height="1675" alt="image" src="https://github.com/user-attachments/assets/ccef7875-bedf-4229-8b90-14ff4148c43a" />
+
 
 ---
 
@@ -137,7 +146,10 @@ This suggested possible lateral movement activity and required further investiga
 
 **Screenshots**
 
-![Firewall investigation of possible lateral movement](YOUR_IMAGE_LINK)
+<img width="1860" height="1675" alt="image" src="https://github.com/user-attachments/assets/ac2cb822-1e4f-4b47-8a59-c2dfefec1d2a" />
+
+
+
 
 ---
 
@@ -159,7 +171,10 @@ This IP was observed as the destination IP in the investigation.
 
 **Screenshots**
 
-![Splunk C2 investigation](YOUR_IMAGE_LINK)
+<img width="1860" height="1678" alt="image" src="https://github.com/user-attachments/assets/c9b85972-8a68-4a85-a093-49219469d6f9" />
+<img width="1857" height="1691" alt="image" src="https://github.com/user-attachments/assets/b561e777-dae3-4eaf-a00a-fb9acaefae18" />
+<img width="1856" height="1678" alt="image" src="https://github.com/user-attachments/assets/1d897f75-f8e6-423d-b187-a27d131c30bf" />
+
 
 ---
 
@@ -173,7 +188,10 @@ The findings suggested possible data exfiltration attempts. This activity would 
 
 **Screenshots**
 
-![Splunk data exfiltration investigation](YOUR_IMAGE_LINK)
+<img width="1857" height="1684" alt="image" src="https://github.com/user-attachments/assets/97f187dc-bc70-4991-83ad-dc3424097f58" />
+<img width="1856" height="1677" alt="image" src="https://github.com/user-attachments/assets/7a62e7b6-44f8-4169-b39e-4825f4072236" />
+
+
 
 ---
 
